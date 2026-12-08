@@ -8,6 +8,9 @@ This is an production ready Knowledge Graph RAG (Retrieval Augmented Generation)
 
 Unlike traditional Vector RAG setups that isolate information into independent text chunks, this architecture maps semantic relationships into a Graph Database, enabling **multi-hop reasoning** and revealing systemic single points of failure across corporate supply chains.
 
+## Demo Video: 
+https://drive.google.com/file/d/1HRIl0GKGXFOnOocxvNxu0Iym9JJjggiD/view?usp=sharing
+
 ## 🏗️ System Architecture
 
 The pipeline processes unstructured SEC 10-K documents through three distinct engineering phases:
